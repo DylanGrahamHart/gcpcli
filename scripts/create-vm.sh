@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PROJECT_ID="${1:-your-gcp-project-id}"
-ZONE="${2:-us-central1-a}"
-INSTANCE_NAME="${3:-medium-vm}"
+PROJECT_ID="${1:-zbm-devbox}"
+ZONE="${2:- us-east-1}"
+INSTANCE_NAME="${3:-GoodPiggly}"
 
 gcloud config set project "${PROJECT_ID}"
 
