@@ -2,7 +2,7 @@
 set -euo pipefail
 
 PROJECT_ID="${1:-zbm-devbox}"
-ZONE="${2:- us-east-1}"
+ZONE="${2:- us-east1}"
 INSTANCE_NAME="${3:-GoodPiggly}"
 
 gcloud config set project "${PROJECT_ID}"
