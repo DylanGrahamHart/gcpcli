@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PROJECT_ID="${1:-zbm-devbox}"
+PROJECT_ID="${1:-zbmllc}"
 ZONE="${2:-us-east1-b}"
 INSTANCE_NAME="${3:-goodpiggles}"
 
